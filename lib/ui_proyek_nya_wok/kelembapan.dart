@@ -4,3 +4,4 @@ class BacaLembap {
 
   const BacaLembap({required this.timestamp, required this.value});
 }
+//rombak ulang ui biar fit sama nanda

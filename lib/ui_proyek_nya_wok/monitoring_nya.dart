@@ -4,7 +4,7 @@ import 'package:syncfusion_flutter_gauges/gauges.dart';
 import 'package:fl_chart/fl_chart.dart';
 import 'kelembapan.dart';
 import 'repo_kelembapan.dart';
-
+//rombak ulang ui biar fit sama nanda
 enum ModePompa { auto, manual }
 
 class Liatin extends StatefulWidget 
